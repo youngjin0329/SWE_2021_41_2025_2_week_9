@@ -23,7 +23,9 @@ def sum_of_squares_of_even(even_int_list: List[int]) -> int:
         The sum of the squares of all even numbers in the list.
     """
     #TODO: Implement sum_of_squares_of_even
-    pass
+    if not even_int_list: # 빈 리스트가 들어올 경우 0을 반환
+        return 0
+    return sum(num ** 2 for num in even_int_list) # <-- 이 부분 수정
 
 #Main function
 def main():
